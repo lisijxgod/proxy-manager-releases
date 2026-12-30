@@ -1,8 +1,8 @@
 {
-  "version": "2.5.50",
-  "url": "https://github.com/lisijxgod/proxy-manager-releases/releases/download/v2.5.50/Proxy.Manager.exe",
-  "sha256": "c849699f8d4dfa7a7d648e6813c0f319b72cf0f9f344b7c0056de07ffdd1e51f",
-  "size": 53080844,
-  "signature": "5U8gM4YRktTgkJdga2uv91D51IKnbhrn3aoSNY_2YtjrzfCTWJFzVzZL06x4x2ZtQE1WwLZNpr0TEINwtmtuCQ",
-  "signature_v2": "LD44sFwMsJnM0t8jD8NZLG_v30Tq_ZI4wNr5yGk4bKrh5BJtBZXNgGL2qnoMy2CyNrvRaQJvU_NUi7nM3YWyCQ"
+  "version": "2.5.51",
+  "url": "https://github.com/lisijxgod/proxy-manager-releases/releases/download/v2.5.51/Proxy.Manager.exe",
+  "sha256": "09d8b855265da2fb50ebdaf70cba0aaed069f1249f70025b7af8e6fddefc4e0d",
+  "size": 53088883,
+  "signature": "9j2nzXhnON16ElP-HxtW56lCTzR7Qd_36e9jN3LaQ_VCVgmAwrr3V3u5E1XqgSnyiW4-9g5QuRQD3cw3Doy-Cg",
+  "signature_v2": "_FwvJ7pT13ZTWaNXxc_GaSNbxWWeHp7i5Ntev8l4Go48XitQ_xBCXAMwoYRKCd_8421PZB2HsmBGDNa60542AQ"
 }
